@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>自分の人生 | 自分が好きなRPGゲームのスクショやスチルたち</title>
+    <link rel="stylesheet" href="課題.css">
+</head>
+<body>
+
+    <header class="hero">
+        <div class="hero-content">
+            <h1>人生</h1>
+            <p>好きなゲームのスクショやスチルたち</p>
+        </div>
+    </header>
+
+    <main class="container">
+        <section class="about">
+            <h2>GAME</h2>
+            <p>Final Fantasy XIV | 崩壊スターレイル</p>
+        </section>
+
+        <!-- カテゴリー絞り込みボタン（JavaScriptで動作） -->
+        <div class="filter-buttons">
+            <button class="filter-btn active" data-filter="all">ALL</button>
+            <button class="filter-btn" data-filter="landscape">LANDSCAPE（風景）</button>
+            <button class="filter-btn" data-filter="portrait">PORTRAIT（人物）</button>
+            <button class="filter-btn" data-filter="battle">BATTLE（戦闘）</button>
+        </div>
+
+        <!-- ギャラリー一覧 -->
+        <section class="gallery" id="gallery">
+            <!-- 作品1 -->
+            <div class="gallery-item" data-category="landscape">
+                <img src="ザナラーン.jpg" alt="ウルダハ">
+                <div class="caption">
+                    <h3>ウルダハ</h3>
+                    <p>Location: 西ザナラーン：ホライズンエッジ</p>
+                </div>
+            </div>
+
+            <!-- 作品2 -->
+            <div class="gallery-item" data-category="landscape">
+                <img src="トロイアコート.jpg" alt="トロイアコート">
+     <div class="caption">
+                    <h3>トロイアコート</h3>
+                    <p>Location: 第十三世界：異界ヴォイド</p>
+                </div>
+            </div>
+
+            <!-- 作品3 -->
+            <div class="gallery-item" data-category="portrait">
+              <img src="ホタル スチル(ツーショット).jpg" alt="ホタル 開拓者(星)">
+                <div class="caption">
+                    <h3>ホタル 開拓者(星)</h3>
+                    <p>Location: ピノコニー：ドリームボーダー</p>
+                </div>
+            </div>
+
+            <!-- 作品4 -->
+            <div class="gallery-item" data-category="portrait">
+                <img src="ホタル スチル.jpg" alt="ホタル スチル">
+                <div class="caption">
+                    <h3>ホタル</h3>
+                    <p>Location: ピノコニー：ドリームボーダー</p>
+                </div>
+            </div>
+
+            <!-- 作品5 -->
+            <div class="gallery-item" data-category="battle">
+                <img src="ナイツ・オブ・ラウンド.jpg" alt="ナイツ・オブ・ラウンド">
+                <div class="caption">
+                    <h3>ナイツ・オブ・ラウンド討滅戦</h3>
+                    <p>Location: アジス・ラー：魔科学研究所</p>
+                </div>
+            </div>
+
+           <!-- 作品6 -->
+            <div class="gallery-item" data-category="battle">
+                <img src="ニーズヘッグ.jpg" alt="ニーズヘッグ">
+                <div class="caption">
+                    <h3>ニーズヘッグ征竜戦</h3>
+                    <p>Location: イシュガルド：雲廊</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- 画像クリック時の拡大モーダル（JavaScriptで制御） -->
+    <div id="modal" class="modal">
+        <span class="close-btn">&times;</span>
+        <img class="modal-content" id="modal-img">
+        <div id="modal-caption"></div>
+    </div>
+
+     <footer>
+    <p>&copy; 2026 My Life. FINAL FANTASY XIV &copy; SQUARE ENIX / 崩壊：スターレイル &copy; COGNOSPHERE</p>
+    </footer>
+
+    <script src="課題.js"></script>
+</body>
+</html>
